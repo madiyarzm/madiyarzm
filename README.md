@@ -4,7 +4,7 @@ I'm a CS student at Minerva University in San Francisco. I work on the systems l
 
 ## Selected work
 
-- **TraceBack**: a VS Code extension for reviewing and steering Claude Code sessions. Downloaded 361 times from the VS Code Marketplace.
+- **TraceBack**: a VS Code extension for reviewing and steering Claude Code sessions. Downloaded 440 times from the VS Code Marketplace.
 - **MeshSync**: offline, shared calibration across ESP32 boards, with CRDT sync over ESP-NOW and deletion that reaches every board.
 - **Strawie**: a real-time collaborative Python IDE for classrooms, built on CRDTs, with sandboxed execution and 50+ users.
 - **AURA**: core engineer on a semi-humanoid robot with a seven-layer stack, from ESP32 firmware to local LLM reasoning.
